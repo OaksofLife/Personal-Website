@@ -252,12 +252,13 @@
       }
     }
   </style>
+<style>body,p,li,span,button{font-family:system-ui,-apple-system,"Segoe UI",sans-serif!important}h1,h2,h3{font-family:"Courier New",monospace!important}</style>
 </head>
 <body>
   <div id="main-content">
     <div class="top-section">
       <div class="header">
-        <a href="direct.html" class="home-button">
+        <a href="index.html" class="home-button">
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
             <path d="M3 13h1v7c0 1.103.897 2 2 2h12c1.103 0 2-.897 2-2v-7h1a1 1 0 0 0 .707-1.707l-9-9a.999.999 0 0 0-1.414 0l-9 9A1 1 0 0 0 3 13zm7 7v-5h4v5h-4zm2-15.586l6 6V15l.001 5H16v-5c0-1.103-.897-2-2-2h-4c-1.103 0-2 .897-2 2v5H6v-9.586l6-6z"/>
           </svg>
@@ -267,6 +268,44 @@
       
       <!-- Projects Grid -->
       <div class="projects-grid">
+        <!-- Claims Model Project -->
+        <div class="project-card">
+          <a href="https://github.com/OaksofLife/Personal-Website/blob/master/assets/claims_model.R">
+            <div class="project-photo-container">
+              <div class="project-photo" style="background-image: url('assets/images/claims-model.png'); background-size: contain; background-repeat: no-repeat; background-color: white;"></div>
+              <div class="project-title-overlay">
+                <h2 class="project-title">Auto Claims Pricing Model</h2>
+              </div>
+            </div>
+            <div class="project-content">
+              <h2 class="project-title">Auto Claims Pricing Model</h2>
+              <p class="project-description">Modelled claim frequency (negative binomial) and severity (Gamma GLM) on 67,856 Australian vehicle policies. On a 20% holdout, total predicted cost was within 0.7% of actual, and the highest-risk tenth cost about 2.5 times as much per policy-year as the lowest, with some uneven middle deciles.</p>
+              <div class="project-technologies">
+                R, GLMs, insuranceData
+              </div>
+            </div>
+          </a>
+        </div>
+        
+        <!-- SheetPilot Project -->
+        <div class="project-card">
+          <a href="sheetpilot.html">
+            <div class="project-photo-container">
+              <div class="project-photo" style="background-image: url('assets/images/SheetPilot.jpg');"></div>
+              <div class="project-title-overlay">
+                <h2 class="project-title">SheetPilot</h2>
+              </div>
+            </div>
+            <div class="project-content">
+              <h2 class="project-title">SheetPilot</h2>
+              <p class="project-description">Python tool that moves spreadsheet data into web forms automatically, cutting out repetitive manual entry.</p>
+              <div class="project-technologies">
+                Python, Selenium, ChromeDriver, Google API, PyInstaller
+              </div>
+            </div>
+          </a>
+        </div>
+        
         <!-- RecycleSmart Project -->
         <div class="project-card">
           <a href="RecycleSmart.html">
@@ -343,25 +382,6 @@
           </a>
         </div>
         
-        <!-- SheetPilot Project -->
-        <div class="project-card">
-          <a href="sheetpilot.html">
-            <div class="project-photo-container">
-              <div class="project-photo" style="background-image: url('assets/images/SheetPilot.jpg');"></div>
-              <div class="project-title-overlay">
-                <h2 class="project-title">SheetPilot</h2>
-              </div>
-            </div>
-            <div class="project-content">
-              <h2 class="project-title">SheetPilot</h2>
-              <p class="project-description">Python automation tool for inputting spreadsheet data into web forms using browser automation.</p>
-              <div class="project-technologies">
-                Python, Selenium, ChromeDriver, Google API, PyInstaller
-              </div>
-            </div>
-          </a>
-        </div>
-        
         <!-- RateMyChinese Project -->
         <div class="project-card">
             <div class="project-photo-container">
@@ -417,7 +437,8 @@
           <img src="assets/icons/github.svg" alt="GitHub" />
         </a>
       </div>
-      <p>&copy; 2025 Andy Chai</p>
+      <p><a style="color:inherit" href="mailto:a5chai@uwaterloo.ca">a5chai@uwaterloo.ca</a> | <a style="color:inherit" href="assets/Andy-Chai-Resume.pdf" download>Download resume</a></p>
+      <p>&copy; 2026 Andy Chai</p>
     </footer>
   </div>
 </body>

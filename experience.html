@@ -296,18 +296,58 @@
         padding: 20px 0;
       }
     }
+    .experience-grid{display:flex;flex-direction:column;gap:24px;max-width:760px;border-left:2px solid #555;padding-left:24px}
+    .experience-card{height:auto}
+    .experience-card::before{content:"";position:absolute;left:-31px;top:32px;width:12px;height:12px;border-radius:50%;background:white}
+    .experience-card:hover{transform:none}
+    .info-card{padding:12px 16px}
   </style>
+<style>body,p,li,span,button{font-family:system-ui,-apple-system,"Segoe UI",sans-serif!important}h1,h2,h3{font-family:"Courier New",monospace!important}</style>
 </head>
 <body>
   <div id="main-content">
     <div class="top-section">
       <div class="header">
-        <a href="direct.html" class="home-button">
+        <a href="index.html" class="home-button">
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
             <path d="M3 13h1v7c0 1.103.897 2 2 2h12c1.103 0 2-.897 2-2v-7h1a1 1 0 0 0 .707-1.707l-9-9a.999.999 0 0 0-1.414 0l-9 9A1 1 0 0 0 3 13zm7 7v-5h4v5h-4zm2-15.586l6 6V15l.001 5H16v-5c0-1.103-.897-2-2-2h-4c-1.103 0-2 .897-2 2v5H6v-9.586l6-6z"/>
           </svg>
         </a>
-        <h1>My Experience</h1>
+        <h1>Actuarial Path &amp; Experience</h1>
+      </div>
+      
+      <!-- Actuarial Exams Section -->
+      <div class="info-section">
+        <h2>Actuarial Exams</h2>
+        <div class="info-grid">
+          <div class="info-card">
+            <h3>Exam P</h3>
+            <span>Passed — January 2026</span>
+          </div>
+          <div class="info-card">
+            <h3>Exam FM</h3>
+            <span>Passed — April 2026</span>
+          </div>
+          <div class="info-card">
+            <h3>MAS-I</h3>
+            <span>Passed — November 2026</span>
+          </div>
+          <div class="info-card">
+            <h3>MAS-II</h3>
+            <span>Sitting — February 2027</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Education Section -->
+      <div class="info-section">
+        <h2>Education</h2>
+        <div class="info-grid">
+          <div class="info-card">
+            <h3>University of Waterloo</h3>
+            <span>Bachelor of Honours Mathematics — Actuarial Science<br>September 2024 - April 2029</span>
+          </div>
+        </div>
       </div>
       
       <!-- Experience Cards Grid -->
@@ -316,20 +356,19 @@
         <div class="experience-card">
           <h2>LeapAP</h2>
           <h3>Developer Co-op</h3>
-          <span class="experience-date">September 2024 - September 2025 · Aurora, ON</span>
-          <div class="experience-photo" style="background-image: url('assets/images/leapap.jpg');"></div>
-          <p>Worked on automating and validating a large-scale utility bill data pipeline, while leading team stand-ups and mentoring incoming co-ops.</p>
+          <span class="experience-date">September 2025 - September 2026 · Aurora, ON</span>
+          <p>Validated and automated a large-scale utility bill data pipeline.</p>
           
           <ul class="project-list">
-            <li>Automated retrieval and processing of utility bills across hundreds of vendor portals for thousands of clients, improving pipeline reliability and reducing manual intervention</li>
-            <li>Built Excel test suites to validate parser output, using XLOOKUP, conditional formatting, and sorting to identify discrepancy patterns and triage parser bugs vs. data issues</li>
-            <li>Identified a tooling gap and independently proposed and built a parser-creation template that reduced setup time for all future parsers</li>
-            <li>Led daily stand-ups and blocked meetings, communicating triage priorities and guiding colleagues through blockers with structured problem breakdowns</li>
-            <li>Mentored new co-op students, sharing institutional knowledge and providing hands-on support throughout their term</li>
+            <li>Developed Excel test suites to validate parser output against existing datasets, separating parser bugs from data issues</li>
+            <li>Automated retrieval and processing of utility bills across hundreds of vendor portals for thousands of clients</li>
+            <li>Proposed and built a reusable parser-creation template that reduced setup time for future integrations</li>
+            <li>Led daily stand-ups and blocker meetings, communicating priorities and identifying high-impact failures</li>
+            <li>Mentored incoming co-op students with hands-on support during onboarding</li>
           </ul>
           
           <div class="experience-technologies">
-            Technologies: Excel (XLOOKUP, Conditional Formatting), Python, SQL, Git
+            Skills: Data Analysis, Data Validation, Excel, Python, SQL
           </div>
         </div>
 
@@ -338,18 +377,17 @@
           <h2>Webis</h2>
           <h3>Independent Paid Contractor</h3>
           <span class="experience-date">February 2025 - September 2025 · Remote</span>
-          <div class="experience-photo" style="background-image: url('assets/images/webis.jpg');"></div>
-          <p>Delivered digital services for multiple client projects, automating manual workflows and independently scoping solutions to open-ended problems.</p>
+          <p>Delivered data processing and software services across multiple client projects.</p>
           
           <ul class="project-list">
-            <li>Worked across multiple client projects</li>
-            <li>Automated spreadsheet-to-web data entry via Python scripting, eliminating repetitive manual input and improving client workflow efficiency</li>
-            <li>Used Excel (XLOOKUP, conditional formatting) to cross-reference form submissions against existing datasets, ensuring data integrity before storage</li>
-            <li>Independently scoped solutions to open-ended problems, including designing a batching approach to manage large-scale data comparison under constrained storage</li>
+            <li>Cross-referenced form submissions against existing datasets with XLOOKUP and conditional formatting to protect data integrity</li>
+            <li>Designed a batching approach for large-scale data comparisons under storage constraints</li>
+            <li>Automated spreadsheet-to-web data entry with Python, eliminating repetitive manual input</li>
+            <li>Identified client requirements and built custom tools for open-ended problems</li>
           </ul>
           
           <div class="experience-technologies">
-            Technologies: Python, Excel (XLOOKUP, Conditional Formatting), Web Automation
+            Skills: Data Integrity, Excel, Python, Pandas
           </div>
         </div>
         
@@ -358,7 +396,6 @@
           <h2>North P&D</h2>
           <h3>Junior Software Engineer</h3>
           <span class="experience-date">March 2023 - June 2023 · Remote</span>
-          <div class="experience-photo" style="background-image: url('assets/images/northpnd.jpg');"></div>
           <p>Contributed to the company's platform presence and gained hands-on experience with collaborative software development practices.</p>
           
           <ul class="project-list">
@@ -376,7 +413,6 @@
           <h2>Catholic Crosscultural Services</h2>
           <h3>Volunteer Team Lead</h3>
           <span class="experience-date">May 2021 - April 2022</span>
-          <div class="experience-photo" style="background-image: url('assets/images/CCS.jpg');"></div>
           <p>Built and led a bilingual volunteer team from scratch to deliver Chinese-English tutoring for elderly newcomers.</p>
           
           <ul class="project-list">
@@ -401,57 +437,17 @@
         </div>
       </div>
 
-      <!-- Actuarial Exams Section -->
-      <div class="info-section">
-        <h2>Actuarial Exams</h2>
-        <div class="info-grid">
-          <div class="info-card">
-            <h3>Exam P</h3>
-            <span>Passed — January 2026</span>
-          </div>
-          <div class="info-card">
-            <h3>Exam FM</h3>
-            <span>Passed — April 2026</span>
-          </div>
-          <div class="info-card">
-            <h3>MAS-I</h3>
-            <span>Sitting — August 2026</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Education Section -->
-      <div class="info-section">
-        <h2>Education</h2>
-        <div class="info-grid">
-          <div class="info-card">
-            <h3>University of Waterloo</h3>
-            <span>Bachelor of Honours Mathematics — Actuarial Science<br>September 2024 - April 2029</span>
-          </div>
-        </div>
-      </div>
-      
       <!-- Skills Section -->
       <div class="skills-section">
         <h2>Technical Skills</h2>
-        <div class="skills-grid">
-          <div class="skill-item">Excel (XLOOKUP, INDEX/MATCH, Pivot Tables)</div>
-          <div class="skill-item">SQL (PostgreSQL)</div>
-          <div class="skill-item">Python (Pandas, NumPy, Scikit-learn)</div>
-          <div class="skill-item">R (ggplot2, dplyr, tidyr)</div>
-          <div class="skill-item">VBA</div>
-          <div class="skill-item">C++</div>
-          <div class="skill-item">Git/GitHub</div>
-          <div class="skill-item">JavaScript</div>
-          <div class="skill-item">React</div>
-          <div class="skill-item">Node.js</div>
-          <div class="skill-item">HTML/CSS</div>
-          <div class="skill-item">AWS</div>
-        </div>
-      </div>
-    </div>
-    
-    <footer>
+        <div class="info-grid">
+<div class="info-card"><h3>Data analysis</h3><span>Excel (XLOOKUP, INDEX/MATCH, Pivot Tables, data validation), SQL (PostgreSQL), R (ggplot2, dplyr, tidyr)</span></div>
+<div class="info-card"><h3>Programming</h3><span>Python (Pandas, NumPy, Matplotlib, Scikit-learn, SciPy), VBA, C++</span></div>
+<div class="info-card"><h3>Tools</h3><span>Git, Python automation scripting</span></div>
+</div>
+</div>
+</div>
+<footer>
       <div class="social-links">
         <a href="https://www.linkedin.com/in/andychai1/" target="_blank" rel="noopener">
           <img src="assets/icons/linkedin.svg" alt="LinkedIn" />
@@ -460,6 +456,7 @@
           <img src="assets/icons/github.svg" alt="GitHub" />
         </a>
       </div>
+      <p><a style="color:inherit" href="mailto:a5chai@uwaterloo.ca">a5chai@uwaterloo.ca</a> | <a style="color:inherit" href="assets/Andy-Chai-Resume.pdf" download>Download resume</a></p>
       <p>&copy; 2026 Andy Chai</p>
     </footer>
   </div>
